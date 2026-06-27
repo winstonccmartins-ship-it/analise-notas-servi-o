@@ -1,0 +1,6 @@
+{
+  "name": "Analisador Fiscal de NFS-e",
+  "description": "Microsserviço e dashboard analítico para extração de dados e validação de retenções federais (INSS, IRRF, CSRF) de Notas Fiscais de Serviço (NFS-e).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
